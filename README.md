@@ -136,7 +136,7 @@ python main.py
 
 Feel free to connect with me on LinkedIn and explore my other projects on GitHub.
 
-[🔗 LinkedIn](https://www.linkedin.com/in/kashan-ghori-9b50b43b)
+[🔗 LinkedIn](https://www.linkedin.com/in/kashan-ghori-9b50b43b4)
 
 [🔗 GitHub](https://github.com/KG-SE)
 
